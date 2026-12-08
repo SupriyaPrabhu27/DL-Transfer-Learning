@@ -33,9 +33,7 @@ Evaluate the model with test accuracy, confusion matrix, classification report, 
 
 ## PROGRAM
 
-### Name: DEEPIKA R
 
-### Register Number:212224230054
 
 ```python
 import torch
